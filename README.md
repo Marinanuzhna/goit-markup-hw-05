@@ -1,120 +1,104 @@
 # goit-markup-hw-05
-
-Що знадобиться
-
-
-
-Макет сторінки у Figma
-Валідатор HTML
-Prettier у VS Code
-
-
-Кроки
+Steps
 
 
 
-1. Створи репозиторій goit-markup-hw-05
+1. Create a repository named `goit-markup-hw-05`
 
-Візьми за основу роботу з ДЗ 4 — через GitHub Template або скопіювавши файли попереднього проєкту в новий репозиторій.
-
-
-
-2. Зроби модальне вікно
-
-Розмітка бекдропа і модалки — у index.html після футера, стилі — у modal.css. Спочатку приховані, показуються класом is-open на бекдропі.
+Use your work from Homework 4 as a base—either via a GitHub Template or by copying the files from the previous project into the new repository.
 
 
 
-3. Додай форми
+2. Create a modal window
 
-Форма підписки у футері, форма заявки в модалці. Кожен інпут — з name і пов'язаним <label>.
-
-
-
-4. Зроби кастомний чекбокс
-
-Оригінальний чекбокс прихований, галочка — з SVG-спрайту, з'являється через opacity.
+Place the markup for the backdrop and the modal in `index.html` after the footer; add the styles in `modal.css`. They should be hidden by default and displayed when the `is-open` class is added to the backdrop.
 
 
 
-5. Оформи форми і стани
+3. Add forms
 
-Зміна кольору рамки й іконки на фокусі, переходи на ховер і фокус — за макетом.
-
-
-
-6. Перевір і здай
-
-Валідатор → Prettier → GitHub Pages → здача на LMS. Якщо щось не сходиться — дивись план виконання ДЗ у кінці модуля, там розібрана вся послідовність.
+Include a subscription form in the footer and an application form within the modal. Each input must have a `name` attribute and an associated `<label>`.
 
 
 
-Вимоги до роботи
+4. Create a custom checkbox
+
+Hide the original checkbox; the checkmark should come from an SVG sprite and appear via the `opacity` property.
 
 
 
-Проєкт
+5. Style the forms and states
 
-Усі стилі написані у відповідних файлах у папці css і коректно підключені
-У назвах файлів немає кирилиці й пробілів — тільки англійські літери, цифри і слова
-Код відформатований за допомогою Prettier
-Весь текстовий контент і всі зображення взяті з макета
-Підключений нормалізатор стилів modern-normalize (мініфікована версія)
+Implement border and icon color changes on focus, as well as transitions for hover and focus states, following the design mockup.
 
 
-Модальне вікно
 
-На бекдропі є id: <div id="modal">
-Розмітка й оформлення бекдропа (темного напівпрозорого фону) — у index.html після футера
-Бекдроп заповнює 100% висоти і ширини в'юпорту і зафіксований у ньому
-Розмітка й оформлення самого модального вікна — після футера
-Стилі модального вікна описані у файлі modal.css
-Модальне вікно спозиціоноване по центру бекдропа — вертикально й горизонтально
-Кнопка закриття — у верхньому правому куті модалки
-Спочатку модальне вікно і бекдроп приховані
-Клас is-open на бекдропі показує бекдроп і модальне вікно
-Іконки всередині інпутів спозиціоновані по центру по вертикалі
+6. Verify and submit
 
+Run the validator, use Prettier, deploy to GitHub Pages, and submit via the LMS. If something doesn't match up, refer to the assignment execution plan at the end of the module—it breaks down the entire sequence of steps. Requirements
 
-Розмітка форм
+Project
 
-Розмічені всі елементи макета
-Теги використані відповідно до свого семантичного змісту
-Розмічена форма підписки у футері з усіма елементами
-Розмічена форма заявки в модальному вікні з усіма елементами
-У всіх інпутів заданий атрибут name
-Значення name описові — точно характеризують призначення поля
-У кожного інпута є пов'язаний <label>
-Інпутам заданий placeholder, якщо в макеті для нього є текст-підказка
-Кнопкам відправлення форм заданий type="submit"
-Усі нові іконки з форм додані в SVG-спрайт icons.svg
-<textarea> має фіксований розмір — користувач не може його змінювати
+All styles are written in separate files within the `css` folder and are correctly linked.
+File names contain no Cyrillic characters or spaces—only English letters, numbers, and words.
+The code is formatted using Prettier.
+All text content and images are taken from the design mockup.
+The `modern-normalize` style normalizer (minified version) is included.
 
 
-Кастомний чекбокс
+Modal Window
 
-Оригінальний чекбокс про прийняття ліцензійної угоди прихований
-Чекбокс оформлений вручну — векторною галочкою з SVG-спрайту
-Структура чекбокса:
+The backdrop has an `id`: `<div id="modal">`.
+The markup and styling for the backdrop (the dark, semi-transparent background) are located in `index.html` after the footer.
+The backdrop covers 100% of the viewport's height and width and is fixed in position.
+The markup and styling for the modal window itself are located after the footer.
+Modal window styles are defined in the `modal.css` file.
+The modal window is centered within the backdrop (both vertically and horizontally).
+The close button is positioned in the top-right corner of the modal.
+By default, the modal window and backdrop are hidden.
+The `is-open` class on the backdrop reveals both the backdrop and the modal window.
+Icons inside input fields are vertically centered.
+
+
+Form Markup
+
+All elements from the design mockup are included in the markup.
+HTML tags are used according to their semantic meaning.
+The subscription form in the footer is fully marked up with all its elements.
+The application form in the modal window is fully marked up with all its elements.
+All input fields have a `name` attribute assigned.
+The `name` values ​​are descriptive and accurately reflect the purpose of each field.
+Every input field has an associated `<label>`.
+Input fields are assigned... Placeholder included if a hint text is present in the design
+Form submission buttons are assigned `type="submit"`
+All new form icons have been added to the `icons.svg` sprite
+The `<textarea>` has a fixed size—users cannot resize it
+
+
+Custom checkbox
+
+The original checkbox for accepting the license agreement is hidden
+The checkbox is custom-styled using a vector checkmark from the SVG sprite
+Checkbox structure:
 <div>
-  <input name="" id="" />
-  <label for="">
-    <span>
-      <svg width="" height="">
-        <use href="" />
-      </svg>
-    </span>
-    <span>I accept the terms and conditions of the <a href="#">Privacy Policy</a></span>
-  </label>
+<input name="" id="" />
+<label for="">
+<span>
+<svg width="" height="">
+<use href="" />
+</svg>
+</span>
+<span>I accept the terms and conditions of the <a href="#">Privacy Policy</a></span>
+</label>
 </div>
 
-Галочка з'являється й зникає за рахунок opacity, а не зміни кольору
+The checkmark appears and disappears via `opacity` rather than color changes
 
 
-Оформлення та стани
+Styling and states
 
-Оформлені елементи форми підписки у футері
-Оформлені елементи форми заявки в модальному вікні
-На фокусі інпута його рамка та іконка змінюють колір (за макетом)
-Для іконок у HTML явно вказані width і height
-Для всіх ефектів ховера і фокуса (колір, фон, тінь) зроблені переходи: час 250ms, функція cubic-bezier(0.4, 0, 0.2, 1)
+Subscription form elements in the footer are styled
+Application form elements in the modal window are styled
+When an input is focused, its border and icon change color (as per the design)
+`width` and `height` attributes are explicitly defined for icons in the HTML
+Transitions are applied to all hover and focus effects (color, background, shadow): duration 250ms, timing function `cubic-bezier(0.4, 0, 0.2, 1)`
